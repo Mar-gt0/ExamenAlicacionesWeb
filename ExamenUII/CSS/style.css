@@ -1,0 +1,48 @@
+.body{
+    text-align: center;
+    background-color: rosybrown;
+}
+
+
+.footer{
+    padding-top: 5000px;
+}
+
+.boton{
+    padding: 5px;
+    background-color: lightcoral;
+    border: 2px;
+}
+
+.b{
+    padding-top: 20px;
+}
+
+h1{
+    color: rgb(119, 18, 38);
+}
+
+#listaTareas {
+  list-style-type: none;
+  padding-left: 0;       
+}
+
+h2{
+    color: rgb(78, 78, 78);
+}
+
+.co{
+    color: rgb(138, 105, 105);
+}
+
+#titulo{
+    background-color: rgb(160, 148, 148);
+}
+
+#fecha{
+    background-color: rgb(160, 148, 148);
+}
+
+#prioridad{
+    background-color: rgb(160, 148, 148);
+}
